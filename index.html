@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0B0B0C" />
+    <meta
+      name="description"
+      content="VENO is a house of ventures in Lahore — technology, events, hospitality, shoes, and travel, under one standard."
+    />
+    <title>VENO — A House of Ventures</title>
+  </head>
+  <body>
+    <!-- Safety net: never a white flash even before CSS/JS arrive -->
+    <style>
+      html, body { background: #0b0b0c; }
+      #root:empty::after {
+        content: 'VENO';
+        display: block;
+        position: fixed;
+        inset: 0;
+        text-align: center;
+        line-height: 100vh;
+        letter-spacing: 0.45em;
+        font-family: Georgia, 'Times New Roman', serif;
+        color: #d4af67;
+        opacity: 0.5;
+      }
+    </style>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
