@@ -136,6 +136,8 @@ export const leaders = [
 export const contact = {
   email: 'admin@vveno.com',
   support: 'support@vveno.com',
+  instagram: 'https://www.instagram.com/vveno.hospitality',
+  instagramHandle: '@vveno.hospitality',
   city: 'Lahore, Pakistan',
   // coords: '31.5204° N — 74.3587° E',
 }

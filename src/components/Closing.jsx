@@ -1,6 +1,6 @@
 import { lazy, Suspense, useRef } from 'react'
 import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion'
-import { FiArrowUp, FiArrowUpRight, FiMail, FiMapPin } from 'react-icons/fi'
+import { FiArrowUp, FiArrowUpRight, FiInstagram, FiMail, FiMapPin } from 'react-icons/fi'
 import { ChapterSeal, Engraved, Lit, Poetic, Seam } from './primitives.jsx'
 import { Magnetic } from './fx.jsx'
 import { contact, ventures } from '../data/content.js'
@@ -117,6 +117,16 @@ export default function Closing() {
             <FiMapPin className="h-3.5 w-3.5 text-aurum/80" aria-hidden="true" />
             <span className="label">{contact.city}</span>
           </p>
+          <a
+            href={contact.instagram}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`VENO on Instagram — ${contact.instagramHandle}`}
+            className="label group flex items-center gap-2.5 text-ivory-dim transition-colors duration-300 hover:text-aurum"
+          >
+            <FiInstagram className="h-3.5 w-3.5 text-aurum/80" aria-hidden="true" />
+            {contact.instagramHandle}
+          </a>
           <a
             href="#hero"
             className="label group flex items-center gap-2.5 text-ivory-dim transition-colors duration-300 hover:text-aurum"

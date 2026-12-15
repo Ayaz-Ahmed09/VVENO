@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from 'framer-motion'
-import { FiArrowUpRight, FiMenu, FiX } from 'react-icons/fi'
+import { FiArrowUpRight, FiInstagram, FiMenu, FiX } from 'react-icons/fi'
 import { EASE } from './primitives.jsx'
 import { contact, ventures } from '../data/content.js'
 
@@ -56,6 +56,15 @@ export default function Nav() {
                 {link.label}
               </a>
             ))}
+            <a
+              href={contact.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`VENO on Instagram — ${contact.instagramHandle}`}
+              className="text-ivory-dim transition-colors duration-300 hover:text-aurum"
+            >
+              <FiInstagram className="h-4.5 w-4.5" aria-hidden="true" />
+            </a>
             <a
               href="#trust"
               className="label border border-aurum bg-aurum px-5 py-2.5 text-ink transition-colors duration-300 hover:bg-aurum-light"
@@ -132,6 +141,16 @@ export default function Nav() {
                     <FiArrowUpRight className="h-4 w-4" aria-hidden="true" />
                   </a>
                 ))}
+                <a
+                  href={contact.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setOpen(false)}
+                  className="flex items-center justify-between text-ivory-dim transition-colors duration-300 hover:text-aurum"
+                >
+                  <span className="label">{contact.instagramHandle} — Instagram</span>
+                  <FiInstagram className="h-4 w-4 text-aurum" aria-hidden="true" />
+                </a>
               </div>
             </div>
 
