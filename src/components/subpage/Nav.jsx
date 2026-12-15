@@ -52,7 +52,7 @@ export default function Nav({ title, links, instagram, instagramHandle }) {
             <span className="display text-lg tracking-[0.14em] text-ivory sm:text-xl">{title}</span>
           </div>
 
-          <div className="hidden items-center gap-6 md:flex lg:gap-8">
+          <div className="hidden items-center gap-6 lg:flex lg:gap-8">
             {links.map((link) => (
               <a
                 key={link.id}
@@ -77,7 +77,7 @@ export default function Nav({ title, links, instagram, instagramHandle }) {
           <button
             type="button"
             onClick={() => setOpen(true)}
-            className="flex items-center gap-2.5 md:hidden"
+            className="flex items-center gap-2.5 lg:hidden"
             aria-label="Open menu"
           >
             <span className="label text-ivory-dim">Menu</span>
@@ -89,7 +89,7 @@ export default function Nav({ title, links, instagram, instagramHandle }) {
       <AnimatePresence>
         {open && (
           <motion.div
-            className="fixed inset-0 z-[60] flex flex-col bg-ink/98 px-6 py-6 backdrop-blur-lg md:hidden"
+            className="fixed inset-0 z-[60] flex flex-col bg-ink/98 px-6 py-6 backdrop-blur-lg lg:hidden"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}

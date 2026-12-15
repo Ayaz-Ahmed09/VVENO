@@ -3,6 +3,7 @@ import Nav from '../components/subpage/Nav.jsx'
 import Hero from '../components/subpage/Hero.jsx'
 import Offerings from '../components/subpage/Offerings.jsx'
 import Showcase from '../components/subpage/Showcase.jsx'
+import Manager from '../components/subpage/Manager.jsx'
 import Enquiry from '../components/subpage/Enquiry.jsx'
 import Footer from '../components/subpage/Footer.jsx'
 import { events } from '../data/content.js'
@@ -41,6 +42,7 @@ export default function EventManagement() {
         />
         <Offerings section={events.services} />
         <Showcase section={events.launch} />
+        <Manager manager={events.manager} />
         <Enquiry config={events.enquiry} />
       </main>
       <Footer page={events} />
